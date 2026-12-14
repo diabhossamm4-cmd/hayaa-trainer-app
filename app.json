@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "HAYAA Academy trainer",
+    "slug": "hayaa-academy-trainer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/i.png",
+    "scheme": "hayaatrainer",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/i.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#407d99"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.hayah.trainer"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/i.png",
+        "backgroundColor": "#407d99"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.hayah.trainer"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/i.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-localization",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/i.png",
+          "imageWidth": 150,
+          "resizeMode": "contain",
+          "backgroundColor": "#407d99"
+        }
+      ],
+      "expo-build-properties",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c5f88264-7767-4fd9-a6d3-18168425780a"
+      }
+    }
+  }
+}

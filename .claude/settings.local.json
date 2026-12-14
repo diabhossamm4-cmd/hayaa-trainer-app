@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(git -C \"g:/hayaa-academy/ttttttt\" log --after=\"2025-12-16\" --before=\"2026-02-17\" --oneline --all)",
+      "Bash(git -C \"g:/hayaa-academy/ttttttt\" log --all --oneline)",
+      "Bash(ls:*)",
+      "Bash(wc -l \"/Users/mac/Downloads/hayah project.openapi \\(1\\).json\")",
+      "Bash(python3 -c \":*)",
+      "Bash(python3:*)",
+      "Bash(LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 bundle exec pod install --project-directory=/Users/mac/Documents/ttttttt/ios)",
+      "Bash(pod --version)",
+      "Bash(LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 /opt/homebrew/bin/pod install)",
+      "Bash(git log --all --oneline --grep=\"plaid\" -i)",
+      "Bash(git log --all -p --follow -S \"plaid\" -i)",
+      "Bash(git log --all -p -S \"plaid\" -i --oneline)",
+      "Bash(git show-ref --tags)",
+      "Bash(git diff HEAD~1 HEAD --no-pager)",
+      "Bash(git log --all --name-status -S \"plaid\" -i)",
+      "Bash(npm install)"
+    ]
+  }
+}

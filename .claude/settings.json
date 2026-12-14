@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E \"\\\\.\\(ts|tsx\\)$\")",
+      "Read(//Users/mac/Documents/hayaa-trainer-app/**)"
+    ]
+  }
+}
