@@ -3,15 +3,17 @@ import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { useEffect, useState } from "react";
-import { Modal, StatusBar, Text, TouchableOpacity, View } from "react-native";
+import { Modal, Platform, StatusBar, Text, TouchableOpacity, View } from "react-native";
 import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
 import { Provider } from "react-redux";
 import { PersistGate } from "redux-persist/integration/react";
 import "../global.css";
-import NetworkLogger from "react-native-network-logger";
 import { ErrorBoundary } from "../src/components/ErrorBoundary";
 import { loadLanguage } from "../src/locales";
 import { persistor, store } from "@/store";
+
+const NetworkLogger =
+  Platform.OS !== "web" ? require("react-native-network-logger").default : null;
 
 SplashScreen.preventAutoHideAsync();
 
@@ -24,7 +26,9 @@ export default function RootLayout() {
   const [showLogger, setShowLogger] = useState(false);
   // إظهار زر الـ Network Logger فقط في وضع التطوير ومع ضبط المتغير لتجنب كشفه للمستخدم النهائي
   const enableLogger =
-    __DEV__ && process.env.EXPO_PUBLIC_SHOW_NET_LOGGER === "true";
+    Platform.OS !== "web" &&
+    __DEV__ &&
+    process.env.EXPO_PUBLIC_SHOW_NET_LOGGER === "true";
 
   useEffect(() => {
     const initialize = async () => {
@@ -53,7 +57,7 @@ export default function RootLayout() {
               translucent
             />
             <Stack screenOptions={{ headerShown: false }} />
-            {enableLogger && (
+            {enableLogger && NetworkLogger && (
               <>
                 {/* <TouchableOpacity
                   onPress={() => setShowLogger(true)}
